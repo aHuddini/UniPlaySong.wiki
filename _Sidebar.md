@@ -7,6 +7,7 @@
 **What plays when**
 - [Desktop Mode](Desktop-Mode)
 - [Fullscreen Mode](Fullscreen-Mode)
+- [Playback](Playback)
 - [Pauses](Pauses)
 - [Default Music and Radio Mode](Default-Music-and-Radio-Mode)
 
