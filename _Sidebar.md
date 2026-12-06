@@ -1,0 +1,14 @@
+**[Home](Home)**
+
+**Start**
+- [Getting Started](Getting-Started)
+- [Adding Music](Adding-Music)
+
+**What plays when**
+- [Desktop Mode](Desktop-Mode)
+- [Fullscreen Mode](Fullscreen-Mode)
+- [Default Music and Radio Mode](Default-Music-and-Radio-Mode)
+
+**More**
+- [Features](Features)
+- [Troubleshooting](Troubleshooting)
