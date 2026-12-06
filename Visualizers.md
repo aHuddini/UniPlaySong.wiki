@@ -16,6 +16,8 @@ Bars beside the top-panel media controls that dance to the music. **On by defaul
 **Bar Behaviour** and **FFT Smoothing** fine-tune how bars jump and fall. Picking a preset overwrites them; change one and
 the preset becomes Custom. Useful ones:
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/visualizers.png" alt="Visualizers settings" width="560">
+
 - **Smooth rise / Smooth fall:** how fast bars answer a beat, and how fast they drop.
 - **Bass punch:** snappy bass bars, floaty treble bars.
 - **Peak hold:** how long a bar holds at its peak.

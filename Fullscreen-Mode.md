@@ -45,6 +45,5 @@ The full settings window only opens in Desktop mode. Choose what appears in Full
 
 ## Themes
 
-UniPlaySong works with modern Fullscreen themes such as ANIKI REMAKE. Themes can show what's playing, add music controls
-and a visualizer of their own. If a theme's welcome or login screen gets music too early, turn on **Theme Compatible
-Login Skip** in **Advanced → Theme Support**.
+UniPlaySong works with modern Fullscreen themes such as ANIKI REMAKE, and some themes need a setting switched on
+(PS5-Experience does). See [Supported Themes](Supported-Themes).

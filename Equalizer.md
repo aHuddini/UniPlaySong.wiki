@@ -1,6 +1,8 @@
 The equalizer raises or lowers bass, mids and treble. Find it in **Live Effects → Equalizer (EQ)**, also under
 **Quick Start**. It works with or without [Live Effects](Live-Effects).
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/equalizer.png" alt="Equalizer with a Bass Boost curve" width="700">
+
 ## Turn it on
 
 1. Tick **Enable equalizer**.

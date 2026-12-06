@@ -32,6 +32,18 @@ Also check **Pauses → Common Events** for "Pause when Playnite loses focus" wi
   **Setup → Downloads → Cookie Source** (Firefox works best) also helps.
 - Use **Retry Failed Downloads** in the UniPlaySong menu to try again.
 
+## Music plays over the theme's login screen music
+
+Some Fullscreen themes play their own music on a login or welcome screen, and UniPlaySong starts on top of it. Turn on
+**Advanced → Theme Support → Theme Compatible Login Skip (Fullscreen)**. UniPlaySong then waits for a key or controller
+press before starting.
+
+Only needed for themes that don't support UniPlaySong; see [Supported Themes](Supported-Themes).
+
+## Music breaks at the PS5-Experience Welcome Hub
+
+Turn on **Advanced → Theme Support → Enable PS5-Experience Theme Patch**. More in [Supported Themes](Supported-Themes#ps5-experience).
+
 ## Music clashes with trailers
 
 If music and theme trailers play over each other, or the Extra Metadata Loader add-on misbehaves, look at

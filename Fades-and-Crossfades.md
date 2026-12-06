@@ -1,5 +1,7 @@
 How music arrives and leaves. Find it in **Live Effects → Fade Transitions**.
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/fades.png" alt="Fade Transitions" width="560">
+
 ## Fade length
 
 - **Fade in:** how long a song takes to come in when you select a game. Longer is smoother.

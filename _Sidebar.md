@@ -11,6 +11,7 @@
 
 **More**
 - [Features](Features)
+- [Supported Themes](Supported-Themes)
 - [Troubleshooting](Troubleshooting)
 
 **Advanced**

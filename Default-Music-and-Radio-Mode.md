@@ -32,6 +32,8 @@ Moving between games without music keeps the same default song going. When it en
 Radio Mode ignores which game you select and plays one continuous mix, like a radio in the background. While it's on,
 it replaces both game music and default music.
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/radio-mode.png" alt="Playback → Music Mode" width="560">
+
 **Turn it on:** **Playback → Music Mode → Enable Radio Mode**, the Radio Mode profile in [Quick Start](Getting-Started#3-pick-a-quick-start-profile),
 or `[UPS] Radio Mode` in Fullscreen's Extensions menu.
 

@@ -23,6 +23,8 @@ music you already have plays without them.
 3. In Playnite: **Settings → Add-ons → Extension Settings → UniPlaySong → Setup → Tools**, and set the paths to
    `yt-dlp.exe` and `ffmpeg.exe`.
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/setup-tools.png" alt="Setup → Tools" width="560">
+
 FFmpeg also powers the audio tools (normalize, trim, convert), so it's worth setting even if you never download.
 
 ## 3. Pick a Quick Start profile

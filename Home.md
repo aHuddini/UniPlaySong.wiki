@@ -23,6 +23,7 @@ Select that game and its music plays. Games without music play the default ambie
 | [Fullscreen Mode](Fullscreen-Mode) | What plays when, with a controller on the couch |
 | [Default Music and Radio Mode](Default-Music-and-Radio-Mode) | What fills the silence, and one continuous mix instead of per-game music |
 | [Features](Features) | Live Effects, equalizer, visualizer, Music Info Card, Spotify, celebration sounds, audio tools |
+| [Supported Themes](Supported-Themes) | Themes that work with UniPlaySong, and the settings some of them need |
 | [Troubleshooting](Troubleshooting) | No sound, failed downloads, music that starts paused |
 
 **Advanced:** [Live Effects](Live-Effects) · [Equalizer](Equalizer) · [Fades and Crossfades](Fades-and-Crossfades) ·

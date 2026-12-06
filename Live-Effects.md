@@ -8,6 +8,8 @@ more. Find them in **Live Effects → Live Effects**.
 
 Nothing on this page does anything while **Enable Live Effects** is off.
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/live-effects.png" alt="Live Effects page" width="560">
+
 ## Styles
 
 | Style | Sounds like |

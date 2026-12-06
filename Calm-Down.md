@@ -1,6 +1,8 @@
 Calm Down softens the music for late-night browsing: quieter, with the sharp treble rolled off. Find it in
 **Live Effects → Calm Down**.
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/calm-down.png" alt="Calm Down" width="560">
+
 ## Switch it on
 
 - **Settings:** tick **Enable Calm Down Mode**.

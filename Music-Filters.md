@@ -1,6 +1,8 @@
 Choose which games get their own music. Games that don't qualify play [default music](Default-Music-and-Radio-Mode)
 instead (or nothing, if default music is off). Find these in **Playback → Trigger Methods**.
 
+<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/music-filters.png" alt="Trigger Methods" width="560">
+
 ## Which games
 
 | Filter | Game music plays only for... | Example |
