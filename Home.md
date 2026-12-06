@@ -25,6 +25,9 @@ Select that game and its music plays. Games without music play the default ambie
 | [Features](Features) | Live Effects, equalizer, visualizer, Music Info Card, Spotify, celebration sounds, audio tools |
 | [Troubleshooting](Troubleshooting) | No sound, failed downloads, music that starts paused |
 
+**Advanced:** [Live Effects](Live-Effects) · [Equalizer](Equalizer) · [Fades and Crossfades](Fades-and-Crossfades) ·
+[Calm Down](Calm-Down) · [Visualizers](Visualizers) · [Music Filters](Music-Filters)
+
 <img src="https://raw.githubusercontent.com/aHuddini/UniPlaySong/main/docs/assets/DEMOScreen1.png" alt="UniPlaySong in Playnite" width="600">
 
 Found a bug or have an idea? [Open an issue](https://github.com/aHuddini/UniPlaySong/issues).

@@ -7,27 +7,18 @@ A per-game music player that takes on the game's art and colours: song list, con
 
 <img src="https://raw.githubusercontent.com/aHuddini/UniPlaySong/main/docs/assets/MusicInfoCard.png" alt="Music Info Card" width="600">
 
-## Live Effects
+## Shape the sound
 
-Real-time reverb and filters, for a concert-hall or late-night feel. Pick a style in **Live Effects → Live Effects**,
-or switch reverb presets from Fullscreen's `[UPS] Reverb Preset` menu.
+Each of these has its own page under **Advanced** in the sidebar.
 
-## Equalizer
-
-A 15-band (or classic 10-band) equalizer with presets such as Bass Boost, Vocal and Rock. **Live Effects → Equalizer (EQ)**.
-Works with or without Live Effects.
-
-## Calm Down
-
-Softens the music for late-night browsing, with presets from Subtle to Whisper. Toggle it in **Live Effects → Calm Down**,
-from Fullscreen's Extensions menu, with a keyboard shortcut, or have it switch on by itself after a while without input.
-
-## Visualizer
-
-A spectrum that dances to the music in Playnite's top bar (on by default), plus optional sidebar and icon glows.
-**Live Effects → Visualizers**. Desktop mode; Fullscreen themes can bring their own.
-
-<img src="https://raw.githubusercontent.com/aHuddini/UniPlaySong/main/docs/assets/DEMOVisualizer.png" alt="Visualizer" width="600">
+| Feature | In short |
+|---|---|
+| [Live Effects](Live-Effects) | Reverb, filters, slowed + reverb and retro radio styles, one click each |
+| [Equalizer](Equalizer) | A 15-band (or classic 10-band) EQ with presets such as Bass Boost, Vocal and Rock |
+| [Fades and Crossfades](Fades-and-Crossfades) | Smoother song changes, up to DJ-style overlaps |
+| [Calm Down](Calm-Down) | Softer, quieter music for late nights, by hand or when you're idle |
+| [Visualizers](Visualizers) | A spectrum in the top bar, a glowing sidebar and icon halos (Desktop) |
+| [Music Filters](Music-Filters) | Game music only for installed, completed, or chosen platforms and genres |
 
 ## Spotify
 

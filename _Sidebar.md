@@ -12,3 +12,11 @@
 **More**
 - [Features](Features)
 - [Troubleshooting](Troubleshooting)
+
+**Advanced**
+- [Live Effects](Live-Effects)
+- [Equalizer](Equalizer)
+- [Fades and Crossfades](Fades-and-Crossfades)
+- [Calm Down](Calm-Down)
+- [Visualizers](Visualizers)
+- [Music Filters](Music-Filters)
