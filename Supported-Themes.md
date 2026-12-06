@@ -6,6 +6,7 @@ visualizer; a few need a setting switched on to behave. Theme settings live in *
 | Theme | Mode | What to do |
 |---|---|---|
 | **ANIKI REMAKE** | Fullscreen | Nothing: supported out of the box, including pausing for its intro and trailer videos |
+| **Solaris** | Fullscreen | Nothing: supported out of the box |
 | **PS5-Experience** | Fullscreen | Turn on **Enable PS5-Experience Theme Patch** (below) |
 | **UniPlaySong Demo (Fullscreen)** | Fullscreen | Nothing. A demo theme with Now Playing, the visualizer, Spotify and player pages; download the `.pthm` from [Releases](https://github.com/aHuddini/UniPlaySong/releases) |
 | Any other theme | Either | Works as normal. If music plays over the theme's login or welcome screen, see [Other Fullscreen themes](#other-fullscreen-themes) |
