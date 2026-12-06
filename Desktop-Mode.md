@@ -26,7 +26,7 @@ change it, as **Group → Page** in UniPlaySong's settings.
 | Step away from the PC | Keeps playing (turn on "Pause when idle" to pause after 15 minutes) | **Pauses → Common Events** |
 | Play a video or music in another app | Keeps playing (turn on "Pause when another app plays audio" to pause) | **Pauses → External Audio** |
 
-<img src="https://raw.githubusercontent.com/wiki/aHuddini/UniPlaySong/images/pauses.png" alt="Pauses → Common Events" width="560">
+Every pause and its options: [Pauses](Pauses).
 
 ## Controls
 

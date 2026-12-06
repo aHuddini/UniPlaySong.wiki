@@ -21,6 +21,7 @@ Select that game and its music plays. Games without music play the default ambie
 | [Adding Music](Adding-Music) | Downloading songs, using your own files, the primary song |
 | [Desktop Mode](Desktop-Mode) | What plays when, with mouse and keyboard |
 | [Fullscreen Mode](Fullscreen-Mode) | What plays when, with a controller on the couch |
+| [Pauses](Pauses) | When the music pauses on its own: games, sleep, idle, other apps |
 | [Default Music and Radio Mode](Default-Music-and-Radio-Mode) | What fills the silence, and one continuous mix instead of per-game music |
 | [Features](Features) | Live Effects, equalizer, visualizer, Music Info Card, Spotify, celebration sounds, audio tools |
 | [Supported Themes](Supported-Themes) | Themes that work with UniPlaySong, and the settings some of them need |
